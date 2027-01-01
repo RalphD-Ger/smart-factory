@@ -53,3 +53,20 @@ h2 {
     font-size: 22px;
     margin: 0;
 }
+
+/* button styles */
+
+button {
+    background-color: #2563eb;
+    color: #f8fafc;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
